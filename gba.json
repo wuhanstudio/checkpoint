@@ -1,0 +1,16 @@
+[
+    {
+        "title": "龙珠大冒险",
+        "banner": "banner.png",
+        "folder": "gba-dragon-ball-advanced-adventure",
+        "description": "Dragon Ball: Advanced Adventure (USA)",
+        "save": "Dragonball-Adventures.sav"
+    },
+    {
+        "title": "龙珠z: 悟空的遗产2",
+        "folder": "gba-dragon-ball-z-the-legacy-of-goku-2",
+        "banner": "banner.jpg",
+        "description": "Dragon Ball Z: The Legacy of Goku 2 (USA)",
+        "save": "The-Legacy-Of-GoKu-2.sav"
+    }
+]
