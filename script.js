@@ -178,7 +178,8 @@ async function loadPC() {
                             <span class="badge badge-pill badge-primary">
                                 Download
                             </span>
-                        </div>
+                        </a>
+                    </div>
                     </div>
                 </div>
             </div>

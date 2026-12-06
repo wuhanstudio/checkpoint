@@ -1,9 +1,16 @@
 [
     {
-        "title": "变形金刚·重拳出击",
-        "banner": "banner.png",
+        "title": "变形金刚·重拳出击 (2003)",
         "folder": "pc-gunmetal",
-        "description": "Gunmetal (2003)",
-        "save": "Gunmetal.dat"
+        "banner": "banner.png",
+        "description": "Gunmetal",
+        "save": "0"
+    },
+    {
+        "title": "泰拉瑞亚 (2011)",
+        "folder": "pc-terraria",
+        "banner": "banner.webp",
+        "description": "Terraria",
+        "save": "hello-terraria.wld"
     }
 ]
