@@ -96,6 +96,55 @@ async function loadNDS() {
     }
 }
 
+async function load3DS() {
+    const container = document.getElementById("3ds");
+
+    try {
+        const response = await fetch("3ds.json");
+
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+
+        const games = await response.json();
+
+        container.innerHTML = games.map(game => `
+            <div class="col col-12 col-sm-6 col-md-4 mt-3">
+                <div class="card zoom">
+                    <img
+                        src="${game.folder}/${game.banner}"
+                        class="card-img-top"
+                        alt="${game.title}"
+                    >
+
+                    <div class="card-body">
+                        <h5 class="card-title">${game.title}</h5>
+
+                        <p class="card-text">
+                            ${game.description}<br />
+                        </p>
+
+                        <a href="${game.folder}/${game.save}"
+                           target="_blank">
+                            <span class="badge badge-pill badge-primary">
+                                Download
+                            </span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        `).join("");
+
+    } catch (error) {
+        console.error("Failed to load 3DS games:", error);
+        container.innerHTML = `
+            <div class="col-12">
+                <p>Failed to load 3DS games.</p>
+            </div>
+        `;
+    }
+}
+
 $( document ).ready(function() {
 
     $(window).on('activate.bs.scrollspy', function (e, obj) {
@@ -126,3 +175,4 @@ $( document ).ready(function() {
 
 document.addEventListener("DOMContentLoaded", loadGBA);
 document.addEventListener("DOMContentLoaded", loadNDS);
+document.addEventListener("DOMContentLoaded", load3DS);
