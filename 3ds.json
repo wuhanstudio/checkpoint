@@ -1,5 +1,12 @@
 [
     {
+        "title": "新·超级马里奥兄弟2 (2012)",
+        "banner": "banner.png",
+        "folder": "3ds-new-super-mario-bros-2",
+        "description": "New Super Mario Bros. 2",
+        "save": "playing"
+    },
+    {
         "title": "生化危机 雇佣兵 3D (2011)",
         "banner": "banner.png",
         "folder": "3ds-resident-evil-mercenaries-3d",
