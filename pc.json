@@ -7,17 +7,24 @@
         "save": "0"
     },
     {
-        "title": "泰拉瑞亚 (2011)",
-        "folder": "pc-terraria",
-        "banner": "banner.webp",
-        "description": "Terraria",
-        "save": "hello-terraria.wld"
-    },
-    {
         "title": "海贼无双3 (2015)",
         "folder": "pc-one-piece-pirate-warriors-3",
         "banner": "banner.jpg",
         "description": "One Piece: Pirate Warriors 3",
         "save": "OP3WIN0000.dat"
+    },
+    {
+        "title": "茶杯头 (2017)",
+        "folder": "pc-cuphead",
+        "banner": "banner.png",
+        "description": "Cuphead",
+        "save": "cuphead_player_data_v1_slot_0.sav"
+    },
+    {
+        "title": "泰拉瑞亚 (2011)",
+        "folder": "pc-terraria",
+        "banner": "banner.webp",
+        "description": "Terraria",
+        "save": "hello-terraria.wld"
     }
 ]
