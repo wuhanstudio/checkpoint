@@ -157,11 +157,14 @@ async function loadPC() {
 
         const games = await response.json();
 
-        container.innerHTML = games.map(game => `
+        container.innerHTML = games.map(game => {
+            const imgSrc = game.folder.startsWith("https://") ? game.banner : `${game.folder}/${game.banner}`;
+            const downloadHref = game.save.startsWith("https://") ? game.save : `${game.folder}/${game.save}`;
+            return `
             <div class="col col-12 col-sm-6 col-md-4 mt-3">
                 <div class="card zoom">
                     <img
-                        src="${game.folder}/${game.banner}"
+                        src="${imgSrc}"
                         class="card-img-top"
                         alt="${game.title}"
                     >
@@ -173,7 +176,7 @@ async function loadPC() {
                             ${game.description}<br />
                         </p>
 
-                        <a href="${game.folder}/${game.save}"
+                        <a href="${downloadHref}"
                            target="_blank">
                             <span class="badge badge-pill badge-primary">
                                 Download
@@ -183,7 +186,7 @@ async function loadPC() {
                     </div>
                 </div>
             </div>
-        `).join("");
+        `}).join("");
 
     } catch (error) {
         console.error("Failed to load PC games:", error);

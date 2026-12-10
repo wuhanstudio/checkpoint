@@ -21,6 +21,13 @@
         "save": "cuphead_player_data_v1_slot_0.sav"
     },
     {
+        "title": "我的世界 (2011)",
+        "folder": "pc-minecraft",
+        "banner": "banner.png",
+        "description": "Minecraft",
+        "save": "https://wuhanstudio.nyc3.cdn.digitaloceanspaces.com/WuhanStudio.mcworld"
+    },
+    {
         "title": "泰拉瑞亚 (2011)",
         "folder": "pc-terraria",
         "banner": "banner.webp",
