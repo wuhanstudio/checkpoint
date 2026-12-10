@@ -1,3 +1,20 @@
+function renderSaveBadge(game) {
+    const normalizedSave = String(game.save || "").trim().toLowerCase();
+
+    if (normalizedSave === "playing") {
+        return '<span class="badge badge-pill badge-danger">Playing</span>';
+    }
+
+    const href = game.save.startsWith("https://") ? game.save : `${game.folder}/${game.save}`;
+    return `
+        <a href="${href}" target="_blank">
+            <span class="badge badge-pill badge-primary">
+                Download
+            </span>
+        </a>
+    `;
+}
+
 async function loadGBA() {
     const container = document.getElementById("gba");
 
@@ -26,12 +43,7 @@ async function loadGBA() {
                             ${game.description}<br />
                         </p>
 
-                        <a href="${game.folder}/${game.save}"
-                           target="_blank">
-                            <span class="badge badge-pill badge-primary">
-                                Download
-                            </span>
-                        </a>
+                        ${renderSaveBadge(game)}
                     </div>
                 </div>
             </div>
@@ -75,12 +87,7 @@ async function loadNDS() {
                             ${game.description}<br />
                         </p>
 
-                        <a href="${game.folder}/${game.save}"
-                           target="_blank">
-                            <span class="badge badge-pill badge-primary">
-                                Download
-                            </span>
-                        </a>
+                        ${renderSaveBadge(game)}
                     </div>
                 </div>
             </div>
@@ -124,12 +131,7 @@ async function load3DS() {
                             ${game.description}<br />
                         </p>
 
-                        <a href="${game.folder}/${game.save}"
-                           target="_blank">
-                            <span class="badge badge-pill badge-primary">
-                                Download
-                            </span>
-                        </a>
+                        ${renderSaveBadge(game)}
                     </div>
                 </div>
             </div>
@@ -176,12 +178,7 @@ async function loadPC() {
                             ${game.description}<br />
                         </p>
 
-                        <a href="${downloadHref}"
-                           target="_blank">
-                            <span class="badge badge-pill badge-primary">
-                                Download
-                            </span>
-                        </a>
+                        ${renderSaveBadge({ ...game, save: game.save, folder: game.folder })}
                     </div>
                     </div>
                 </div>

@@ -12,5 +12,12 @@
         "banner": "banner.jpg",
         "description": "Dragon Ball Z: The Legacy of Goku 2 (USA)",
         "save": "The-Legacy-Of-GoKu-2.sav"
+    },
+    {
+        "title": "龙珠Z: 布欧的愤怒 (2004)",
+        "folder": "gba-dragon-ball-z-buu-s-fury",
+        "banner": "banner.png",
+        "description": "Dragon Ball Z: Buu's Fury (USA)",
+        "save": "playing"
     }
 ]
