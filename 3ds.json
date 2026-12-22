@@ -12,5 +12,12 @@
         "folder": "3ds-resident-evil-mercenaries-3d",
         "description": "Resident Evil: Mercenaries 3D",
         "save": "MER_SAVE.dat"
+    },
+    {
+        "title": "生化危机 启示录 (2012)",
+        "banner": "banner.png",
+        "folder": "3ds-resident-evil-revelations",
+        "description": "Resident Evil: Revelations",
+        "save": "playing"
     }
 ]
