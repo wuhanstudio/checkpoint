@@ -5,5 +5,19 @@
         "folder": "nds-new-super-mario-bros",
         "description": "New Super Mario Bros. (Europe)",
         "save": "New Super Mario Bros. (Europe) (En,Fr,De,Es,It).sav"
+    },
+    {
+        "title": "马里奥赛车 (2005)",
+        "banner": "banner.png",
+        "folder": "nds-mario-kart",
+        "description": "Mario Kart (Europe)",
+        "save": "playing"
+    },
+    {
+        "title": "动物森友会 (2005)",
+        "banner": "banner.png",
+        "folder": "nds-animal-crossing-wild-world",
+        "description": "Animal Crossing: Wild World",
+        "save": "playing"
     }
 ]
