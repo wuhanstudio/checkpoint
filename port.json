@@ -1,9 +1,16 @@
 [
     {
-        "title": "蔚蓝 (2018)",
+        "title": "蔚蓝 (2024)",
         "folder": "port-celeste",
         "banner": "banner.png",
-        "description": "Celeste",
+        "description": "Celeste on PortMaster",
         "link": "https://portmaster.games/port/?name=celeste"
+    },
+    {
+        "title": "龙珠Z: 电光火石3 (2026)",
+        "folder": "port-dragon-ball-z-budokai-tenkaichi-3",
+        "banner": "banner.png",
+        "description": "Dragon Ball Z: Budokai Tenkaichi 3",
+        "link": "https://github.com/z3xox/Tenkaichi3Decomp"
     }
 ]
