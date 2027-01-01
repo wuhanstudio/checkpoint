@@ -98,6 +98,24 @@ a:active {
     border-bottom: 2px solid #000;
 }
 
+.hr-blurry {
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+    color: #808080;
+}
+
+.hr-blurry::before, .hr-blurry::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, rgba(0, 0, 0, 0.3));
+}
+
+.hr-blurry::after {
+    transform: scaleX(-1);
+}
+
 /*-------- Footer --------*/
 
 .hust {
